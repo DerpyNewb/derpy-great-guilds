@@ -199,7 +199,7 @@ You need:
 ```sh
 lua tools/_guilds_harness.lua              # the model and panel against a stubbed campaign
 lua tools/_guilds_bounty_harness.lua       # the bounty board against a stubbed world
-py tools/mutate_guilds.py                  # break the rules 239 ways; a harness must notice each
+py tools/mutate_guilds.py                  # break the rules 328 ways; a harness must notice each
 py tools/gen_great_guilds.py --check       # DB rows, loc and every design rule
 py tools/gen_great_guilds.py --write       # regenerate the TSVs
 py tools/gen_guilds_ui.py --write          # regenerate the .twui.xml layouts

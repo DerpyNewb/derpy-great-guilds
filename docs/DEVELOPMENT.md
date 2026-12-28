@@ -287,7 +287,7 @@ Run everything from the repo root.
 | Parse | `luac -p <file>` for the four scripts | Lua 5.1.5 |
 | Test | `lua tools/_guilds_harness.lua` | Runs the shipped Lua against a stubbed campaign and panel. Prints `harness ok`. |
 | Bounties | `lua tools/_guilds_bounty_harness.lua` | The bounty board against a stubbed world. Prints `bounty harness ok`. |
-| Mutation | `py tools/mutate_guilds.py` | Breaks the rules 284 ways, one at a time, in the shipped Lua; a harness must fail on each. Restores the file byte for byte. A mutant whose anchor no longer matches is reported, not skipped. |
+| Mutation | `py tools/mutate_guilds.py` | Breaks the rules 328 ways, one at a time, in the shipped Lua; a harness must fail on each. Restores the file byte for byte. A mutant whose anchor no longer matches is reported, not skipped. |
 | Opener maths | `py tools/check_guilds_anchor.py` | Extracts `GGUI.btn_anchor` from the shipped script and runs it against measured HUD geometry. |
 | Data | `py tools/gen_great_guilds.py --check`, then `--write` | Builds every DB row and loc line, and `zzz_derpy_guilds_bounty_data.lua`, and refuses on a broken rule (below). |
 | Layouts | `py tools/gen_guilds_ui.py --check`, then `--write` | Its XML emitter is `gen_guilds_emitter.py`, a deliberate copy of the Zharr Exchange's, so a fix made here cannot change that mod's output. |
