@@ -12,7 +12,7 @@ if not mct then return end
 
 local m = mct:register_mod("derpy_great_guilds")
 m:set_title("The Great Guilds")
-m:set_author("derpy")
+m:set_author("_D3rpyN3wb_")
 m:set_description("Earn Favour with seven guilds during your campaign and spend "
     .. "it on their services. Settings are fixed when a campaign starts. "
     .. "Change them from the main menu before starting a new one. In multiplayer, "

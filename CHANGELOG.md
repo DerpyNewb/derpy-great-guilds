@@ -3,6 +3,10 @@
 Builds of `derpy_great_guilds.pack`, newest first. The detail behind each entry is in
 `docs/history/`.
 
+## Unreleased (not on the Workshop)
+
+- The MCT page names `_D3rpyN3wb_` as its author.
+
 ## 2026-11-27 - build EE9DF939
 
 MD5 `EE9DF939B14C733F4D6CA9BB0F7101FF`, 65,957,371 bytes. Tested in game and uploaded to the
